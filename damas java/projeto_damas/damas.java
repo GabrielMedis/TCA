@@ -615,7 +615,6 @@ public class damas {
             } else temQueContinuarComendo = false;
             return true;
         }
-        if (primeira != null && primeira.ehDoJogador(vez)) return false;
         if (temQueContinuarComendo) return false;
         if (temCapturaObrigatoria(vez)) {
             System.out.println("IMPOSSIVEL: VOCE E OBRIGADO A COMER!");
